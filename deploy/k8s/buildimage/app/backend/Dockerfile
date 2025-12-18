@@ -1,5 +1,5 @@
 # Use an OpenJDK base image for Java
-FROM ubi8/openjdk-17:1.23
+FROM eclipse-temurin:17-jre-alpine
 
 # Use ADD to download the JAR directly from GitHub
 ADD https://github.com/adregis/spring-boot-reactjs-app-2/raw/refs/heads/main/backend/target/weather-0.0.1-SNAPSHOT.jar main.jar
